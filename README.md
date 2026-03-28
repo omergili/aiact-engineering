@@ -47,3 +47,6 @@ Engineering for the EU AI Act Compliance involves the following aspects:
 ### AI Engineering 
 1. [LLM engineer handbook](https://github.com/SylphAI-Inc/LLM-engineer-handbook)
 
+
+### AI Act Compliance Tools
+1. [NeuralFlow (@neuralflow/ai-act)](https://github.com/omergili/neuralflow) - Open-source Article 50 transparency badge and compliance checker. One script tag adds JSON-LD metadata, meta tags, and visible disclosure to websites. CLI: `npx @neuralflow/ai-act check https://your-site.com`. 5.1 KB, zero dependencies, MIT licensed.
